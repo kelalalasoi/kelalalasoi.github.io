@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K. — Observations</title>
+<meta name="description" content="K. — a personal archive of research, teaching, essays and unfinished thoughts.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F1F0EC}
+a{color:#171717;text-decoration:none}a:hover{color:#777D73}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#5C5B57}
+@keyframes fa{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes zz{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translate(6px,-18px);opacity:0}}
+.kit{position:fixed;right:24px;bottom:16px;width:72px;height:48px;padding:0;border:0;background:none;cursor:pointer;z-index:20;transition:transform 5s linear}
+.kit.left{transform:translateX(calc(-100vw + 120px))}
+.kit:focus-visible{outline:2px dashed #171717}
+.cs{position:absolute;left:0;bottom:0;display:none}
+.kit.flip .cs{transform:scaleX(-1)}
+.kit .sl{display:block}.kit:hover .sl{display:none}.kit:hover .aw{display:block}
+.kit.go .sl,.kit.go .aw{display:none}
+.kit.go .wa{display:block;animation:fa .4s steps(1) infinite}.kit.go .wb{display:block;animation:fa .4s steps(1) infinite reverse}
+.zz{position:absolute;left:30px;top:-10px;animation:zz 2.4s steps(6) infinite}
+.kit:hover .zz,.kit.go .zz{display:none}
+@media (prefers-reduced-motion:reduce){.kit{transition:none}.zz,.kit.go .wa,.kit.go .wb{animation:none}.kit.go .wb{display:none}}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:26px 0;border-bottom:1px solid #C9C8C3}
+.t{flex:999 1 420px;font-family:'Cormorant Garamond',serif;font-size:32px;line-height:1.18}
+</style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+<div style="background: #F1F0EC; color: #171717; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<button id="kit" class="kit flip" type="button" aria-label="Pet the cat">
+<span class="zz" aria-hidden="true"><svg width="9" height="12" viewBox="0 0 9 12" shape-rendering="crispEdges"><rect x="0" y="0" width="9" height="3" fill="#171717"></rect><rect x="6" y="3" width="3" height="3" fill="#171717"></rect><rect x="3" y="6" width="3" height="3" fill="#171717"></rect><rect x="0" y="9" width="9" height="3" fill="#171717"></rect></svg></span>
+<svg class="cs sl" width="72" height="39" viewBox="0 0 72 39" shape-rendering="crispEdges" aria-hidden="true"><rect x="45" y="0" width="3" height="3" fill="#171717"></rect><rect x="63" y="0" width="3" height="3" fill="#171717"></rect><rect x="42" y="3" width="6" height="3" fill="#171717"></rect><rect x="60" y="3" width="6" height="3" fill="#171717"></rect><rect x="39" y="6" width="3" height="3" fill="#171717"></rect><rect x="42" y="6" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="6" width="3" height="3" fill="#171717"></rect><rect x="57" y="6" width="3" height="3" fill="#171717"></rect><rect x="60" y="6" width="3" height="3" fill="#FFFFFF"></rect><rect x="63" y="6" width="3" height="3" fill="#171717"></rect><rect x="36" y="9" width="3" height="3" fill="#171717"></rect><rect x="39" y="9" width="6" height="3" fill="#FFFFFF"></rect><rect x="45" y="9" width="12" height="3" fill="#171717"></rect><rect x="57" y="9" width="6" height="3" fill="#FFFFFF"></rect><rect x="63" y="9" width="3" height="3" fill="#171717"></rect><rect x="30" y="12" width="39" height="3" fill="#171717"></rect><rect x="27" y="15" width="42" height="3" fill="#171717"></rect><rect x="27" y="18" width="45" height="3" fill="#171717"></rect><rect x="27" y="21" width="45" height="3" fill="#171717"></rect><rect x="0" y="24" width="6" height="3" fill="#171717"></rect><rect x="27" y="24" width="15" height="3" fill="#171717"></rect><rect x="42" y="24" width="6" height="3" fill="#FFFFFF"></rect><rect x="48" y="24" width="9" height="3" fill="#171717"></rect><rect x="57" y="24" width="6" height="3" fill="#FFFFFF"></rect><rect x="63" y="24" width="9" height="3" fill="#171717"></rect><rect x="0" y="27" width="6" height="3" fill="#171717"></rect><rect x="27" y="27" width="45" height="3" fill="#171717"></rect><rect x="0" y="30" width="9" height="3" fill="#171717"></rect><rect x="27" y="30" width="45" height="3" fill="#171717"></rect><rect x="3" y="33" width="66" height="3" fill="#171717"></rect><rect x="6" y="36" width="60" height="3" fill="#171717"></rect></svg><svg class="cs aw" width="72" height="39" viewBox="0 0 72 39" shape-rendering="crispEdges" aria-hidden="true"><rect x="45" y="0" width="3" height="3" fill="#171717"></rect><rect x="63" y="0" width="3" height="3" fill="#171717"></rect><rect x="42" y="3" width="6" height="3" fill="#171717"></rect><rect x="60" y="3" width="6" height="3" fill="#171717"></rect><rect x="39" y="6" width="3" height="3" fill="#171717"></rect><rect x="42" y="6" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="6" width="3" height="3" fill="#171717"></rect><rect x="57" y="6" width="3" height="3" fill="#171717"></rect><rect x="60" y="6" width="3" height="3" fill="#FFFFFF"></rect><rect x="63" y="6" width="3" height="3" fill="#171717"></rect><rect x="36" y="9" width="3" height="3" fill="#171717"></rect><rect x="39" y="9" width="6" height="3" fill="#FFFFFF"></rect><rect x="45" y="9" width="12" height="3" fill="#171717"></rect><rect x="57" y="9" width="6" height="3" fill="#FFFFFF"></rect><rect x="63" y="9" width="3" height="3" fill="#171717"></rect><rect x="30" y="12" width="39" height="3" fill="#171717"></rect><rect x="27" y="15" width="42" height="3" fill="#171717"></rect><rect x="27" y="18" width="45" height="3" fill="#171717"></rect><rect x="27" y="21" width="18" height="3" fill="#171717"></rect><rect x="45" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="48" y="21" width="12" height="3" fill="#171717"></rect><rect x="60" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="63" y="21" width="9" height="3" fill="#171717"></rect><rect x="0" y="24" width="6" height="3" fill="#171717"></rect><rect x="27" y="24" width="18" height="3" fill="#171717"></rect><rect x="45" y="24" width="3" height="3" fill="#FFFFFF"></rect><rect x="48" y="24" width="12" height="3" fill="#171717"></rect><rect x="60" y="24" width="3" height="3" fill="#FFFFFF"></rect><rect x="63" y="24" width="9" height="3" fill="#171717"></rect><rect x="0" y="27" width="6" height="3" fill="#171717"></rect><rect x="27" y="27" width="45" height="3" fill="#171717"></rect><rect x="0" y="30" width="9" height="3" fill="#171717"></rect><rect x="27" y="30" width="45" height="3" fill="#171717"></rect><rect x="3" y="33" width="66" height="3" fill="#171717"></rect><rect x="6" y="36" width="60" height="3" fill="#171717"></rect></svg><svg class="cs wa" width="60" height="45" viewBox="0 0 60 45" shape-rendering="crispEdges" aria-hidden="true"><rect x="6" y="0" width="3" height="3" fill="#171717"></rect><rect x="6" y="3" width="6" height="3" fill="#171717"></rect><rect x="42" y="3" width="3" height="3" fill="#171717"></rect><rect x="54" y="3" width="3" height="3" fill="#171717"></rect><rect x="6" y="6" width="6" height="3" fill="#171717"></rect><rect x="39" y="6" width="6" height="3" fill="#171717"></rect><rect x="51" y="6" width="6" height="3" fill="#171717"></rect><rect x="6" y="9" width="6" height="3" fill="#171717"></rect><rect x="39" y="9" width="18" height="3" fill="#171717"></rect><rect x="6" y="12" width="9" height="3" fill="#171717"></rect><rect x="36" y="12" width="21" height="3" fill="#171717"></rect><rect x="9" y="15" width="6" height="3" fill="#171717"></rect><rect x="33" y="15" width="24" height="3" fill="#171717"></rect><rect x="9" y="18" width="33" height="3" fill="#171717"></rect><rect x="42" y="18" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="18" width="6" height="3" fill="#171717"></rect><rect x="51" y="18" width="3" height="3" fill="#FFFFFF"></rect><rect x="54" y="18" width="3" height="3" fill="#171717"></rect><rect x="6" y="21" width="36" height="3" fill="#171717"></rect><rect x="42" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="21" width="6" height="3" fill="#171717"></rect><rect x="51" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="54" y="21" width="3" height="3" fill="#171717"></rect><rect x="6" y="24" width="51" height="3" fill="#171717"></rect><rect x="3" y="27" width="51" height="3" fill="#171717"></rect><rect x="3" y="30" width="48" height="3" fill="#171717"></rect><rect x="3" y="33" width="48" height="3" fill="#171717"></rect><rect x="3" y="36" width="9" height="3" fill="#171717"></rect><rect x="15" y="36" width="6" height="3" fill="#171717"></rect><rect x="36" y="36" width="6" height="3" fill="#171717"></rect><rect x="48" y="36" width="6" height="3" fill="#171717"></rect><rect x="0" y="39" width="6" height="3" fill="#171717"></rect><rect x="18" y="39" width="6" height="3" fill="#171717"></rect><rect x="33" y="39" width="6" height="3" fill="#171717"></rect><rect x="51" y="39" width="6" height="3" fill="#171717"></rect><rect x="0" y="42" width="3" height="3" fill="#171717"></rect><rect x="21" y="42" width="3" height="3" fill="#171717"></rect><rect x="30" y="42" width="6" height="3" fill="#171717"></rect><rect x="54" y="42" width="3" height="3" fill="#171717"></rect></svg><svg class="cs wb" width="60" height="45" viewBox="0 0 60 45" shape-rendering="crispEdges" aria-hidden="true"><rect x="6" y="0" width="3" height="3" fill="#171717"></rect><rect x="6" y="3" width="6" height="3" fill="#171717"></rect><rect x="42" y="3" width="3" height="3" fill="#171717"></rect><rect x="54" y="3" width="3" height="3" fill="#171717"></rect><rect x="6" y="6" width="6" height="3" fill="#171717"></rect><rect x="39" y="6" width="6" height="3" fill="#171717"></rect><rect x="51" y="6" width="6" height="3" fill="#171717"></rect><rect x="6" y="9" width="6" height="3" fill="#171717"></rect><rect x="39" y="9" width="18" height="3" fill="#171717"></rect><rect x="6" y="12" width="9" height="3" fill="#171717"></rect><rect x="36" y="12" width="21" height="3" fill="#171717"></rect><rect x="9" y="15" width="6" height="3" fill="#171717"></rect><rect x="33" y="15" width="24" height="3" fill="#171717"></rect><rect x="9" y="18" width="33" height="3" fill="#171717"></rect><rect x="42" y="18" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="18" width="6" height="3" fill="#171717"></rect><rect x="51" y="18" width="3" height="3" fill="#FFFFFF"></rect><rect x="54" y="18" width="3" height="3" fill="#171717"></rect><rect x="6" y="21" width="36" height="3" fill="#171717"></rect><rect x="42" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="45" y="21" width="6" height="3" fill="#171717"></rect><rect x="51" y="21" width="3" height="3" fill="#FFFFFF"></rect><rect x="54" y="21" width="3" height="3" fill="#171717"></rect><rect x="6" y="24" width="51" height="3" fill="#171717"></rect><rect x="3" y="27" width="51" height="3" fill="#171717"></rect><rect x="3" y="30" width="48" height="3" fill="#171717"></rect><rect x="3" y="33" width="48" height="3" fill="#171717"></rect><rect x="6" y="36" width="12" height="3" fill="#171717"></rect><rect x="39" y="36" width="12" height="3" fill="#171717"></rect><rect x="6" y="39" width="6" height="3" fill="#171717"></rect><rect x="15" y="39" width="6" height="3" fill="#171717"></rect><rect x="39" y="39" width="6" height="3" fill="#171717"></rect><rect x="48" y="39" width="6" height="3" fill="#171717"></rect><rect x="6" y="42" width="3" height="3" fill="#171717"></rect><rect x="18" y="42" width="3" height="3" fill="#171717"></rect><rect x="39" y="42" width="3" height="3" fill="#171717"></rect><rect x="51" y="42" width="3" height="3" fill="#171717"></rect></svg>
+</button>
+
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px)">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 28px 0; border-bottom: 1px solid #C9C8C3">
+<a href="index.html" style="font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500; line-height: 1">K.</a>
+<span class="mono">Archive / 03 / Observations</span>
+<a href="index.html" class="mono" style="color: #171717; display: inline-flex; align-items: center; gap: 10px; min-height: 44px">Menu
+<svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" fill="none" stroke="#171717" stroke-width="1.2"><line x1="0" y1="1" x2="18" y2="1"></line><line x1="0" y1="6" x2="18" y2="6"></line><line x1="0" y1="11" x2="18" y2="11"></line></svg></a>
+</header>
+
+<section style="display: flex; flex-wrap: wrap; gap: 48px; padding: clamp(64px, 9vw, 128px) 0 clamp(56px, 7vw, 96px)">
+<div style="flex: 1 1 220px; max-width: 280px; padding-top: 20px"><p class="mono" style="margin: 0">03 — Curiosity</p></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(64px, 9vw, 132px); line-height: 0.95; letter-spacing: -0.015em">Observations</h1>
+<p style="margin: 40px 0 0; max-width: 580px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 28px; line-height: 1.3; color: #3F3E3B">Essays on language, books, numbers and people — written because a question wouldn’t leave me alone.</p>
+</div>
+</section>
+
+<section style="padding: 0 0 clamp(72px, 9vw, 140px)">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding-bottom: 16px; border-bottom: 1px solid #171717">
+<span class="mono" style="flex: 0 0 80px">Year</span>
+<span class="mono" style="flex: 999 1 420px">Essay</span>
+<span class="mono" style="flex: 0 0 160px">Theme</span>
+</div>
+<a href="semantic-satiation.html" class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">Semantic satiation — why does a repeated word start to sound so strange?</span><span class="mono" style="flex: 0 0 160px">Language</span></a>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">The formation and development of the number 0 — Part I</span><span class="mono" style="flex: 0 0 160px">History of ideas</span></div>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">The formation and development of the number 0 — Part II</span><span class="mono" style="flex: 0 0 160px">History of ideas</span></div>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">(Not a book review) The food-chain misunderstanding you may have when reading Harari’s <em>Sapiens</em></span><span class="mono" style="flex: 0 0 160px">Books</span></div>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">Some miscellaneous opinions on reading <em>Genius on the Left, Lunatic on the Right</em></span><span class="mono" style="flex: 0 0 160px">Books</span></div>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">Vietnamese Lingaism — why should Vietnamese normalise talking about sex, as we used to?</span><span class="mono" style="flex: 0 0 160px">Culture</span></div>
+<div class="row"><span class="mono" style="flex: 0 0 80px">2023</span><span class="t">Don’t make yourself a stalker after a breakup</span><span class="mono" style="flex: 0 0 160px">People</span></div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 48px; padding: 0 0 clamp(72px, 9vw, 140px)">
+<div style="flex: 1 1 220px; max-width: 280px"><p class="mono" style="margin: 0">Writing elsewhere</p></div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<a href="https://blog.happioteam.com/vietnam-media-landscape-2022/" style="display: flex; flex-direction: column; gap: 8px; padding: 24px 0; border-top: 1px solid #C9C8C3"><span class="mono">2022 · Freelance article</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.2">Vietnam Media Landscape 2022 ↗</span><span style="font-size: 15px; line-height: 1.55; color: #3F3E3B">Researched and written for a foreign agency.</span></a>
+<a href="https://img1.wsimg.com/blobby/go/5255d76e-1f34-4d67-ad2a-a30f0feab1a0/%5BPapa%20Mama%20Poo%5D%20Tinh%20V%C3%A2n%20-%20Th%E1%BB%A7%20Th%E1%BB%89%20Th%C3%B9%20Th%C3%AC.pdf" style="display: flex; flex-direction: column; gap: 8px; padding: 24px 0; border-top: 1px solid #C9C8C3; border-bottom: 1px solid #C9C8C3"><span class="mono">2020 · Handbook · Papa Mama Poo</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.2">Tinh Vân — Thủ thỉ thù thì ↗</span><span style="font-size: 15px; line-height: 1.55; color: #3F3E3B">A day in the life of Táo, a child with autism and ADHD — raising awareness of children’s mental health in Vietnam.</span></a>
+</div>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 32px 0 48px; border-top: 1px solid #171717">
+<a href="index.html" class="mono" style="color: #171717">← Back to the archive</a>
+<span class="mono">© 2026</span>
+</footer>
+
+</div>
+</div>
+<script>
+(function () {
+  var kit = document.getElementById('kit');
+  if (!kit) return;
+  var side = 'right', walking = false;
+  function paint() {
+    var flip = walking ? side === 'left' : side === 'right';
+    kit.className = 'kit' + (side === 'left' ? ' left' : '') + (walking ? ' go' : '') + (flip ? ' flip' : '');
+  }
+  kit.addEventListener('click', function () {
+    if (walking) return;
+    side = side === 'right' ? 'left' : 'right';
+    walking = true; paint();
+    setTimeout(function () { walking = false; paint(); }, 5000);
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
