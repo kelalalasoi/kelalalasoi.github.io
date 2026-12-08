@@ -1,4 +1,6 @@
-# Hướng dẫn website K. — kllls.github.io
+# Hướng dẫn website ks. — kelalalasoi.github.io
+
+> Web đang chạy tại **https://kelalalasoi.github.io** (repo `kelalalasoi/kelalalasoi.github.io`). Ở mọi chỗ bên dưới có chữ `kllls`, hãy hiểu là `kelalalasoi`.
 
 Tài liệu này giúp bạn đưa website lên GitHub Pages và tự cập nhật nó về sau: sửa chữ, thêm ảnh, thêm link, thêm bài viết. Bạn không cần biết lập trình, chỉ cần làm theo từng bước và chép đúng các khối mẫu.
 
@@ -28,14 +30,13 @@ Phần dưới đây viết theo cách A hoặc B (username là `kllls`). Nếu 
 ## 1. Trong thư mục có gì
 
 ```
-kllls.github.io/
+kelalalasoi.github.io/
 ├── index.html                 ← Trang chủ (có bông cúc pixel)
-├── research.html              ← Research & Teaching
-├── semantic-satiation.html    ← Bài essay mẫu
+├── research.html              ← Research: publications, working papers, dự án, hội thảo
+├── experience.html            ← Professional experience: giảng dạy, NielsenIQ, học vấn, giải thưởng
 ├── observations.html          ← Danh sách essay
-├── projects.html              ← Dự án
-├── reading.html               ← Danh sách đọc
-├── thoughts.html              ← Unfinished thoughts
+├── semantic-satiation.html    ← Bài essay mẫu
+├── about.html                 ← About me
 ├── assets/
 │   ├── favicon.svg            ← Biểu tượng bông cúc trên tab trình duyệt
 │   └── images/                ← Để ảnh vào đây
@@ -193,7 +194,11 @@ Hiện một số PDF đang được lưu trên dịch vụ cũ (`img1.wsimg.com
    Đổi `<div class="row">` thành `<a href="number-zero-part-1.html" class="row">` và đổi `</div>` ở cuối dòng đó thành `</a>`.
 6. Muốn bài hiện ở trang chủ: trong `index.html`, chép một khối `<a href=… > … </a>` trong phần **From the archive** rồi sửa.
 
-### 4.6. Thêm một "Unfinished thought"
+### 4.6. Thêm một bài publication (trang research.html)
+
+Chép một khối `<div class="pub"> … </div>` trong phần Publications, dán lên đầu danh sách và sửa năm, loại bài, tiêu đề, tác giả, tạp chí, DOI. Tên của bạn được in đậm bằng `<strong …>Nguyen, T.T.C.</strong>`.
+
+### 4.6b. (Cũ) Thêm một "Unfinished thought" — trang này đã bỏ, bỏ qua mục này
 
 Trong `thoughts.html`, chép khối này và dán lên **đầu** danh sách (sau dòng `<section style="display: grid; …">`):
 
