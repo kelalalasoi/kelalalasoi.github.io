@@ -52,6 +52,41 @@ a{color:#171717;text-decoration:none}a:hover{color:#777D73}
 .tip.dn{transform:translate(-50%,16px)}
 @media (prefers-reduced-motion:reduce){.fl use{transition:none}}
 </style>
+<style>
+.wt{display:flex;flex-wrap:wrap;gap:24px 48px;padding:0 0 clamp(72px,9vw,140px)}
+.wl{flex:1 1 220px;max-width:280px}.wl h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:34px}.wl p{margin:12px 0 0;font-size:15px;line-height:1.55;color:#3F3E3B}
+.wc{flex:999 1 560px;min-width:0;border-top:1px solid #171717;padding-top:24px}
+.wm,.wst span,.wh,.wdc span,.wdc em,.wk,.wn,.wgl,.wfl{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#5C5B57}
+.wst{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:20px;padding-bottom:28px}
+.wst b{display:block;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:56px;line-height:1}.wst span{display:block;margin-top:8px}
+.wtw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 48px;border-top:1px solid #C9C8C3;padding-top:24px}
+.wh{margin:0 0 6px;color:#171717}
+.wb{padding:9px 0}.wgl{display:flex;justify-content:space-between;margin-bottom:8px}.wgl span:first-child{color:#171717}
+.wbt{height:2px;background:#C9C8C3;position:relative}.wbt i{position:absolute;left:0;top:-4px;height:10px;background:#171717;transition:width .25s}
+.wdc{display:flex;align-items:flex-end;gap:6px;height:190px;padding-top:18px}
+.wdc button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;padding:0;border:0;background:none;cursor:pointer;min-width:0}
+.wdc button i{display:block;width:100%;max-width:28px;background:#171717}.wdc button em{font-style:normal;font-size:10px;letter-spacing:.04em;margin-bottom:4px}
+.wdc button span{margin-top:8px;font-size:10px;letter-spacing:.06em;padding-bottom:2px;border-bottom:1px solid transparent}
+.wdc.sel button i{background:#C9C8C3}.wdc.sel button.on i{background:#171717}.wdc button.on span{color:#171717;border-bottom-color:#171717}
+.wdc button:hover i{background:#777D73}
+.wn{margin:10px 0 0;font-size:10px}
+#wf{margin-top:32px;border-top:1px solid #C9C8C3}
+.wdg{display:flex;flex-wrap:wrap;gap:8px 24px;padding:16px 0;border-bottom:1px solid #C9C8C3;transition:opacity .2s}
+.wfl{flex:0 0 150px;display:flex;flex-direction:column;gap:4px;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.wfl b{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:26px;letter-spacing:0;text-transform:none;color:#171717;line-height:1}
+.wfl small{font-size:10px;letter-spacing:.08em;line-height:1.5}
+.wfr{flex:999 1 280px;display:flex;flex-wrap:wrap;gap:1px;align-content:flex-start;min-width:0}
+.wfr button{width:15px;height:15px;padding:0;border:0;background:none;cursor:pointer;display:block}
+.wfr button svg{display:block;width:100%;height:100%;transition:transform .15s}
+.wfr button:hover svg,.wfr button.on svg{transform:scale(1.6)}.wfr button.on{position:relative;z-index:1}
+#wf.sel .wdg{opacity:.28}#wf.sel .wdg.on{opacity:1}
+.wk{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}.wk span{display:inline-flex;align-items:center;gap:8px}.wk svg{width:16px;height:16px}
+.wcap{min-height:72px;padding:14px 0;border-top:1px solid #C9C8C3;margin-top:14px}.wdg .wcap{flex:1 1 100%;min-height:0;margin-top:4px;padding-bottom:0}
+.wcap a{display:block;font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.2}
+.wdc button:focus-visible,.wfr button:focus-visible,.wfl:focus-visible{outline:2px dashed #171717;outline-offset:2px}
+@media (max-width:600px){.wfr button{width:12px;height:12px}.wdc{height:150px;gap:3px}.wfl{flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){.wbt i,.wdg,.wfr button svg{transition:none}}
+</style>
 </head>
 <body>
 <div style="background: #F1F0EC; color: #171717; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
@@ -171,6 +206,44 @@ document.getElementById('atlL').setAttribute('d',pth(fs.flatMap(f=>pl(f.geometry
 document.getElementById('atlC').setAttribute('d',pth(fs.filter(f=>VIS.includes(f.properties.name)).flatMap(f=>pl(f.geometry)),.15));go(cur,true)}).catch(()=>{});
 document.head.appendChild(ld);
 }
+</script>
+<section class="wt">
+<div class="wl"><h2>Watching</h2><p>Stories are how I study people when I'm off the clock. Pick a decade to see what I watch from it; each flower is one title.</p></div>
+<div class="wc"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="wdF"><g fill="#F1F0EC" stroke="#171717" stroke-width="1.2"><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(0)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(45)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(90)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(135)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(180)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(225)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(270)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(315)"/></g><circle r="2.6" fill="#171717"/></g>
+<g id="wdS"><g fill="#171717" stroke="#171717" stroke-width="1.2"><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(0)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(45)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(90)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(135)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(180)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(225)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(270)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(315)"/></g><circle r="2.6" fill="#F1F0EC"/></g>
+<g id="wdO"><g fill="#C9C8C3" stroke="#8F8E89" stroke-width="1.2"><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(0)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(45)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(90)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(135)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(180)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(225)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(270)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(315)"/></g><circle r="2.6" fill="#5C5B57"/></g></defs></svg>
+<div class="wst" id="wst"><div><b>—</b><span>Titles</span></div><div><b>—</b><span>Films</span></div><div><b>—</b><span>Series</span></div><div><b>—</b><span>Hours of film</span></div></div>
+<div class="wtw">
+<div><p class="wh" id="wgT">Genres · all decades</p><div id="wg"></div></div>
+<div><p class="wh">By decade of release</p><div class="wdc" id="wd" role="group" aria-label="Decades"></div><p class="wn" id="wdn">Tap a column. Tap again for all.</p></div>
+</div>
+<div id="wf"></div>
+<div class="wk"><span><svg viewBox="-10 -10 20 20"><use href="#wdF"/></svg>Film</span><span><svg viewBox="-10 -10 20 20"><use href="#wdS"/></svg>Series</span><span><svg viewBox="-10 -10 20 20"><use href="#wdO"/></svg>Other</span></div>
+<div class="wcap" id="wcap" aria-live="polite"><span class="wm">Tap a frame</span></div>
+</div></section>
+<script>
+{fetch('assets/watch.json').then(r=>r.json()).then(({G,D})=>{const K=['Film','Series','Other'];const decs=[];for(let d=1930;d<=2020;d+=10)decs.push(d);
+const by={};decs.forEach(d=>by[d]=[]);D.forEach((t,i)=>{const d=Math.floor(t[1]/10)*10;if(by[d])by[d].push(i)});
+const wg=document.getElementById('wg'),wgT=document.getElementById('wgT'),wd=document.getElementById('wd'),wf=document.getElementById('wf'),cap=document.getElementById('wcap'),wdn=document.getElementById('wdn');
+function tops(ix){const c={};ix.forEach(i=>D[i][3].forEach(g=>c[g]=(c[g]||0)+1));return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([g,v])=>[G[g],v])}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function bars(ix){const t=tops(ix).slice(0,6),m=t.length?t[0][1]:1;wg.innerHTML=t.map(([g,v])=>`<div class="wb"><div class="wgl"><span>${esc(g)}</span><span>${Math.round(v/ix.length*100)}%</span></div><div class="wbt"><i style="width:${(v/m*100).toFixed(1)}%"></i></div></div>`).join('')}
+const mx=Math.max(...decs.map(d=>by[d].length));
+wd.innerHTML=decs.map(d=>`<button type="button" data-d="${d}" aria-label="${d}s, ${by[d].length} titles"><em>${by[d].length}</em><i style="height:${Math.max(2,by[d].length/mx*100).toFixed(1)}%"></i><span>${String(d).slice(2)}s</span></button>`).join('');
+wf.innerHTML=decs.filter(d=>by[d].length).map(d=>{const t=tops(by[d]).slice(0,3).map(x=>esc(x[0])).join(' · ');const ix=by[d].slice().sort((a,b)=>D[a][1]-D[b][1]);
+return `<div class="wdg" data-d="${d}"><button type="button" class="wfl" data-d="${d}"><b>${d}s</b><span>${by[d].length} title${by[d].length>1?'s':''}</span><small>${t}</small></button><div class="wfr">${ix.map(i=>`<button type="button" data-i="${i}" aria-label="${esc(D[i][0])} (${D[i][1]})"><svg viewBox="-10 -10 20 20"><use href="#wd${'FSO'[D[i][2]]}"/></svg></button>`).join('')}</div></div>`}).join('');
+let cur=null,on=null;
+function pick(d){cur=(cur===d)?null:d;wd.classList.toggle('sel',!!cur);wf.classList.toggle('sel',!!cur);
+wd.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.d===cur));wf.querySelectorAll('.wdg').forEach(g=>g.classList.toggle('on',+g.dataset.d===cur));
+if(cur){bars(by[cur]);wgT.textContent='Genres · '+cur+'s · '+by[cur].length+' titles';wdn.textContent='Showing the '+cur+'s. Tap again for all.'}else{bars(D.map((_,i)=>i));wgT.textContent='Genres · all decades';wdn.textContent='Tap a column. Tap again for all.'}}
+wd.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.d)});
+wf.addEventListener('click',e=>{const l=e.target.closest('.wfl');if(l){pick(+l.dataset.d);return}const b=e.target.closest('.wfr button');if(!b)return;
+if(on)on.classList.remove('on');on=b;b.classList.add('on');b.closest('.wdg').appendChild(cap);const t=D[+b.dataset.i];
+cap.innerHTML=`<a href="https://www.imdb.com/title/${esc(t[4])}/">${esc(t[0])} ↗</a><span class="wm">${t[1]} · ${K[t[2]]} · ${esc(t[3].slice(0,3).map(g=>G[g]).join(', '))} · #${t[5]} watched</span>`});
+bars(D.map((_,i)=>i));
+const st=document.getElementById('wst').querySelectorAll('b');st[0].textContent=D.length;st[1].textContent=D.filter(t=>t[2]===0).length;st[2].textContent=D.filter(t=>t[2]===1).length;st[3].textContent=Math.round(D.reduce((a,t)=>a+(t[6]||0),0)/60).toLocaleString('en-US');
+}).catch(()=>{});}
 </script>
 <section style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 0 0 clamp(72px, 9vw, 140px)">
 <div class="lab"><h2 class="h2" style="margin: 0">Elsewhere</h2></div>
