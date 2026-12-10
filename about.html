@@ -36,6 +36,22 @@ a{color:#171717;text-decoration:none}a:hover{color:#777D73}
 .col{flex:999 1 560px;min-width:0}
 </style>
 <style>[hidden]{display:none!important}</style>
+<style>
+.atl-v{display:flex;flex-wrap:wrap;gap:0 20px;margin:0 0 8px}
+.atl-v button{font:inherit;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#5C5B57;background:none;border:0;border-bottom:1px solid transparent;padding:0;min-height:44px;cursor:pointer}
+.atl-v button[aria-pressed=true]{color:#171717;border-bottom-color:#171717}
+.atl-v button:hover{color:#777D73}.atl-v button:focus-visible,.fl:focus-visible{outline:2px dashed #171717;outline-offset:2px}
+.atl{position:relative;height:clamp(320px,52vw,600px);border-top:1px solid #C9C8C3;border-bottom:1px solid #C9C8C3;overflow:hidden;touch-action:manipulation}
+.atl svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fl{cursor:pointer}.fl:hover use,.fl.on use{transform:scale(1.35)}.fl use{transform-box:fill-box;transform-origin:center;transition:transform .15s}
+.tip{position:absolute;left:0;top:0;pointer-events:none;background:#F1F0EC;border:1px solid #171717;padding:8px 12px 9px;white-space:nowrap;transform:translate(-50%,calc(-100% - 16px))}
+.tip b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;line-height:1.1}
+.tip span{display:block;margin-top:4px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#5C5B57}
+.st{font-family:'Cormorant Garamond',serif;font-size:56px;line-height:1}
+@media (max-width:600px){.atl{height:118vw}}
+.tip.dn{transform:translate(-50%,16px)}
+@media (prefers-reduced-motion:reduce){.fl use{transition:none}}
+</style>
 </head>
 <body>
 <div style="background: #F1F0EC; color: #171717; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
@@ -93,6 +109,69 @@ a{color:#171717;text-decoration:none}a:hover{color:#777D73}
 <a href="https://www.16personalities.com/profiles/67975d164fab4" class="mono" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; color: #171717; border-bottom: 1px solid #171717">Full profile on 16Personalities ↗</a>
 </div>
 </section>
+<section style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 0 0 clamp(72px, 9vw, 140px)">
+<div class="lab"><h2 class="h2" style="margin: 0">Places</h2><p class="d" style="margin: 12px 0 0">Where I come from, and where curiosity has taken me so far. Each flower is a place; tap one to see its name.</p></div>
+<div class="col" style="border-top: 1px solid #171717; padding-top: 24px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px;padding-bottom:28px">
+<div><div class="st">03</div><p class="mono" style="margin:8px 0 0">Roots</p></div>
+<div><div class="st">34</div><p class="mono" style="margin:8px 0 0">Places in Vietnam</p></div>
+<div><div class="st">06</div><p class="mono" style="margin:8px 0 0">Countries</p></div>
+<div><div class="st">15</div><p class="mono" style="margin:8px 0 0">Cities abroad</p></div>
+</div>
+<div class="atl-v" role="group" aria-label="Map view"><button type="button" data-v="world" aria-pressed="true">World</button><button type="button" data-v="asia" aria-pressed="false">Asia</button><button type="button" data-v="sea" aria-pressed="false">Southeast Asia</button><button type="button" data-v="uk" aria-pressed="false">United Kingdom</button><button type="button" data-v="vn" aria-pressed="false">Vietnam</button><button type="button" data-v="north" aria-pressed="false">North</button><button type="button" data-v="mid" aria-pressed="false">Middle</button><button type="button" data-v="south" aria-pressed="false">South</button></div>
+<div class="atl" id="atl"><svg id="atlS" viewBox="0 0 1000 438" preserveAspectRatio="xMidYMid meet" aria-label="Map of places I have been">
+<defs><g id="flA"><g fill="#F1F0EC" stroke="#171717" stroke-width="1.1"><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(45)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(90)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(135)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(180)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(225)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(270)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(315)"/></g><circle r="2.6" fill="#171717"/></g>
+<g id="flR"><g fill="#171717" stroke="#171717" stroke-width="1.1"><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(45)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(90)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(135)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(180)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(225)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(270)"/><ellipse cx="0" cy="-4.6" rx="2.5" ry="4.4" transform="rotate(315)"/></g><circle r="2.6" fill="#F1F0EC"/></g></defs>
+<path id="atlL" fill="#E3E2DD"/><path id="atlC" fill="#CBCAC4"/><g id="atlF"></g></svg>
+<div class="tip" id="atlT" hidden><b></b><span></span></div></div>
+<p class="mono" style="margin:16px 0 0;display:flex;gap:20px;flex-wrap:wrap;align-items:center"><span style="display:inline-flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="-10 -10 20 20"><use href="#flA"/></svg> Visited</span><span style="display:inline-flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="-10 -10 20 20"><use href="#flR"/></svg> Roots</span><span style="display:inline-flex;align-items:center;gap:8px"><span style="width:14px;height:10px;background:#CBCAC4;display:inline-block"></span> Countries visited</span></p>
+</div>
+</section>
+<script>
+{const P=[["Thái Bình", "Maternal hometown", 1, 789.63, 186.86], ["Phủ Lý, Hà Nam", "Paternal hometown", 1, 788.4, 186.57], ["Hạ Long, Quảng Ninh", "Birthplace", 1, 791.35, 185.24], ["Bangkok", "Thailand", 0, 776.73, 208.44], ["Singapore", "Singapore", 0, 788.38, 248.35], ["Kuala Lumpur", "Malaysia", 0, 782.36, 242.6], ["Hong Kong", "Hong Kong, China", 0, 809.75, 180.81], ["Guangzhou", "China", 0, 806.72, 178.2], ["Brighton", "United Kingdom", 0, 499.66, 89.46], ["Liverpool", "United Kingdom", 0, 492.9, 81.49], ["Manchester", "United Kingdom", 0, 494.66, 81.28], ["Bristol", "United Kingdom", 0, 493.75, 87.52], ["Bournemouth", "United Kingdom", 0, 495.44, 89.77], ["Portsmouth", "United Kingdom", 0, 497.36, 89.53], ["Leeds", "United Kingdom", 0, 496.32, 80.3], ["London", "United Kingdom", 0, 499.69, 87.33], ["Winchester", "United Kingdom", 0, 496.83, 88.72], ["Bath", "United Kingdom", 0, 494.3, 87.73], ["Lùng Cúng", "Northern Vietnam", 0, 782.92, 182.72], ["Bắc Giang", "Northern Vietnam", 0, 788.74, 184.21], ["Tuyên Quang", "Northern Vietnam", 0, 785.74, 182.43], ["Việt Trì", "Northern Vietnam", 0, 786.56, 184.05], ["Hà Nội", "Northern Vietnam", 0, 787.96, 184.98], ["Hưng Yên", "Northern Vietnam", 0, 788.72, 186.21], ["Hải Phòng", "Northern Vietnam", 0, 790.31, 185.53], ["Hòa Bình", "Northern Vietnam", 0, 786.7, 185.69], ["Mộc Châu", "Northern Vietnam", 0, 784.74, 185.56], ["Sa Pa", "Northern Vietnam", 0, 781.71, 180.75], ["Ninh Bình", "Northern Vietnam", 0, 788.73, 187.5], ["Nam Định", "Northern Vietnam", 0, 789.18, 186.95], ["Thanh Hóa", "Central Vietnam", 0, 788.46, 188.92], ["Đà Nẵng", "Central Vietnam", 0, 796.97, 201.06], ["Quy Nhơn", "Central Vietnam", 0, 800.73, 208.37], ["Nha Trang", "Central Vietnam", 0, 801.21, 213.33], ["Đà Lạt", "Central Vietnam", 0, 799.25, 214.3], ["Phú Yên", "Central Vietnam", 0, 801.21, 210.59], ["Huế", "Central Vietnam", 0, 795.11, 199.73], ["Nghệ An", "Central Vietnam", 0, 788.79, 192.57], ["TP. Hồ Chí Minh", "Southern Vietnam", 0, 794.81, 218.03], ["Trà Vinh", "Southern Vietnam", 0, 794.06, 220.77], ["Đồng Tháp", "Southern Vietnam", 0, 791.95, 219.06], ["Bến Tre", "Southern Vietnam", 0, 794.08, 219.77], ["Cần Thơ", "Southern Vietnam", 0, 792.48, 220.45], ["Côn Đảo", "Southern Vietnam", 0, 795.12, 224.79], ["Phú Quốc", "Southern Vietnam", 0, 787.4, 219.83], ["Bạc Liêu", "Southern Vietnam", 0, 792.51, 222.83], ["Sóc Trăng", "Southern Vietnam", 0, 793.12, 221.83], ["Kiên Giang", "Southern Vietnam", 0, 790.55, 220.51], ["Vĩnh Long", "Southern Vietnam", 0, 792.94, 219.74], ["An Giang", "Southern Vietnam", 0, 791.44, 219.32], ["Long An", "Southern Vietnam", 0, 794.08, 218.8], ["Cà Mau", "Southern Vietnam", 0, 790.96, 223.18]];
+const svg=document.getElementById('atlS'),F=document.getElementById('atlF'),T=document.getElementById('atlT'),box=document.getElementById('atl');
+const NS='http://www.w3.org/2000/svg';let cur='world';function reg(p){return p[3]<520?'uk':(p[1].indexOf('Vietnam')>-1||p[2])?'vn':p[1].indexOf('China')>-1?'asia':'sea'}let vb=[0,0,1000,438],H=438,sel=null,anim=0;
+function pr(lon,lat){const l=lon*Math.PI/180,p=lat*Math.PI/180,p2=p*p,p4=p2*p2;return [500+182.8*l*(0.8707-0.131979*p2+p4*(-0.013791+p4*(0.003971*p2-0.001529*p4))),-182.8*p*(1.007226+p2*(0.015085+p4*(-0.044475+0.028874*p2-0.005916*p4)))]}
+const top0=pr(0,84)[1];
+function bb(a,b,c,d){const p=[pr(a,b),pr(c,d),pr(a,d),pr(c,b)];const xs=p.map(q=>q[0]),ys=p.map(q=>q[1]-top0);const x0=Math.min(...xs),y0=Math.min(...ys);return [x0,y0,Math.max(...xs)-x0,Math.max(...ys)-y0]}
+const V={world:bb(-128,-44,158,71),sea:bb(94,-1,117,24),vn:bb(101.5,7,116,23.6),uk:bb(-6,49.6,2.2,55.4),asia:bb(62,-9,148,54),north:bb(102.6,19.9,108.0,23.4),mid:bb(103.8,11.5,112.9,20.1),south:bb(103.6,8.4,107.4,11.2)};
+const IS=[['Hoàng Sa',[[16.83,112.34],[16.67,112.73],[16.53,111.61],[16.45,111.5],[15.78,111.2],[16.98,112.27],[16.45,111.71],[16.03,112.5],[17.08,111.5],[16.95,112.0]]],['Trường Sa',[[8.64,111.92],[10.38,114.36],[11.05,114.28],[11.43,114.33],[10.18,114.36],[9.88,114.33],[7.89,112.92],[10.67,114.42],[11.08,115.02],[9.9,115.53],[7.37,113.84],[8.96,113.69],[10.37,114.48],[8.37,115.23]]]];
+const IG=document.createElementNS(NS,'g');F.parentNode.insertBefore(IG,F);
+const isl=IS.map(([n,pts])=>{const ds=pts.map(([la,lo])=>{const [x,y]=pr(lo,la);const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y-top0);c.setAttribute('fill','#8F8E89');IG.appendChild(c);return c});
+const xs=pts.map(q=>pr(q[1],q[0])[0]),ys=pts.map(q=>pr(q[1],q[0])[1]-top0);const t=document.createElementNS(NS,'text');t.textContent='Quần đảo '+n;t.setAttribute('fill','#5C5B57');t.setAttribute('font-family',"'IBM Plex Mono',monospace");t.setAttribute('letter-spacing','.08em');t.setAttribute('text-anchor','middle');
+t.dataset.x=(Math.min(...xs)+Math.max(...xs))/2;t.dataset.y=Math.max(...ys);IG.appendChild(t);return {ds,t}});
+const nodes=P.map((p,i)=>{const g=document.createElementNS(NS,'g');g.setAttribute('class','fl');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',p[0]);
+const u=document.createElementNS(NS,'use');u.setAttribute('href',p[2]?'#flR':'#flA');g.appendChild(u);F.appendChild(g);
+g.addEventListener('click',e=>{e.stopPropagation();if(cur==='world'){go(reg(p));setTimeout(()=>show(i),480)}else show(i)});g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}});return g});
+function fit(r){const w=box.clientWidth,h=box.clientHeight;let [x,y,bw,bh]=r;const pad=.08;x-=bw*pad;y-=bh*pad;bw*=1+2*pad;bh*=1+2*pad;
+if(bw/bh<w/h){const n=bh*w/h;x-=(n-bw)/2;bw=n}else{const n=bw*h/w;y-=(n-bh)/2;bh=n}return [x,y,bw,bh]}
+function place(){const k=vb[2]/box.clientWidth,s=Math.max(14,Math.min(20,box.clientWidth/50))*k*(cur==='world'?.7:1);
+nodes.forEach((g,i)=>{g.setAttribute('transform',`translate(${P[i][3]},${P[i][4]}) scale(${s/20})`)});
+isl.forEach(o=>{o.ds.forEach(c=>c.setAttribute('r',2*k));o.t.setAttribute('font-size',10*k);o.t.setAttribute('x',o.t.dataset.x);o.t.setAttribute('y',+o.t.dataset.y+16*k);o.t.style.display=(cur==='vn'||cur==='sea'||(cur==='mid'&&o.t.textContent.indexOf('Hoàng')>-1))?'':'none'});
+svg.setAttribute('viewBox',vb.map(n=>n.toFixed(2)).join(' '));pos()}
+function pos(){if(sel===null){T.hidden=true;return}const k=box.clientWidth/vb[2];T.style.left=((P[sel][3]-vb[0])*k)+'px';const ty=(P[sel][4]-vb[1])*k;T.style.top=ty+'px';T.classList.toggle('dn',ty<80);const tx=(P[sel][3]-vb[0])*k;T.style.left=Math.max(90,Math.min(box.clientWidth-90,tx))+'px';T.hidden=false}
+function show(i){if(sel!==null)nodes[sel].classList.remove('on');sel=i;nodes[i].classList.add('on');T.firstChild.textContent=P[i][0];T.lastChild.textContent=P[i][1];F.appendChild(nodes[i]);pos()}
+function hide(){if(sel!==null)nodes[sel].classList.remove('on');sel=null;pos()}
+
+function go(v,inst){cur=v;document.querySelectorAll('.atl-v button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));hide();
+const to=fit(V[v]),from=vb.slice();cancelAnimationFrame(anim);
+if(inst||matchMedia('(prefers-reduced-motion: reduce)').matches){vb=to;place();return}
+const t0=performance.now();(function st(t){const a=Math.min(1,(t-t0)/450),e=a<.5?2*a*a:1-Math.pow(-2*a+2,2)/2;vb=from.map((n,j)=>n+(to[j]-n)*e);place();if(a<1)anim=requestAnimationFrame(st)})(t0)}
+document.querySelectorAll('.atl-v button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.v)));
+svg.addEventListener('click',hide);
+new ResizeObserver(()=>{if(box.clientWidth)go(cur,true)}).observe(box);
+function pth(polys,eps){let d='';for(const poly of polys){if(poly[0].every(c=>c[0]>110.3&&c[0]<116.8&&c[1]>6.5&&c[1]<17.8))continue;if(poly[0].every(c=>c[1]<-58))continue;
+for(const ring of poly){let q=[],l=null,sg=[];for(const c of ring){let [x,y]=pr(c[0],c[1]);y-=top0;if(l&&Math.hypot(x-l[0],y-l[1])<eps)continue;if(l&&Math.abs(x-l[0])>300){sg.push(q);q=[]}q.push([x,y]);l=[x,y]}sg.push(q);
+for(const s of sg)if(s.length>2)d+='M'+s.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L')+'Z'}}return d}
+const VIS=['Vietnam','United Kingdom','Thailand','Singapore','Malaysia','China','Hong Kong'];
+const ld=document.createElement('script');ld.src='https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js';
+ld.onload=()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(r=>r.json()).then(w=>{const fs=topojson.feature(w,w.objects.countries).features;
+const pl=g=>g?(g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[]):[];
+document.getElementById('atlL').setAttribute('d',pth(fs.flatMap(f=>pl(f.geometry)),.25));
+document.getElementById('atlC').setAttribute('d',pth(fs.filter(f=>VIS.includes(f.properties.name)).flatMap(f=>pl(f.geometry)),.15));go(cur,true)}).catch(()=>{});
+document.head.appendChild(ld);
+}
+</script>
 <section style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 0 0 clamp(72px, 9vw, 140px)">
 <div class="lab"><h2 class="h2" style="margin: 0">Elsewhere</h2></div>
 <div class="col" style="border-top: 1px solid #171717; display: flex; flex-direction: column">
